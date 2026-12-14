@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hệ thống Cấp số Văn bản - PC07</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #f1f5f9;
+    }
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <iframe
+    src="https://script.google.com/macros/s/AKfycbyT0WRmIR6y9p1x9MYnPr7ikd8Nd60z8PQfy0bKdgCSZM3fMp9NMHpOuMMR5lSS6eZA/exec"
+    allow="clipboard-write"
+  ></iframe>
+</body>
+</html>
